@@ -1,9 +1,13 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"inputbox-desc": "پہلے توں متعین HTML فارم شامل کرݨ دی اجازت ݙیوو",
+	"inputbox-error-no-type": "تساں بݨاوݨ آلے ان پٹ باکس دی قسم مخصوص کائنی کیتی۔",
+	"inputbox-error-bad-type": "ان پٹ باکس قسم \"$1\" کائنی پچھاݨی ڳئی۔\nمہربانی کر تے \"create\"، \"comment\"، \"search\"، \"search2\" یا \"fulltext\" مخصوص کرو۔",
 	"inputbox-tryexact": "ٹھیک جوڑ رلاؤ",
 	"inputbox-searchfulltext": "پوری عبارت ڳولو",
 	"inputbox-createarticle": "ورقہ بݨاؤ",
